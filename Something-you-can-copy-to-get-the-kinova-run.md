@@ -23,9 +23,9 @@
   * If you want to see your Robot Model only (without its environment), type:
    ` roslaunch kinova_description display_kinova_robot_original.launch `
   * If you want to see the Robot with its environment, type:
-    `roslaunch kinova_description display_kinova_robot_robot.launch model_name:="tmp_left"`
+    `roslaunch kinova_description display_kinova_robot.launch model_name:="tmp_left"`
     or
-    `roslaunch kinova_description display_kinova_robot_robot.launch model_name:="tmp_right"`
+    `roslaunch kinova_description display_kinova_robot.launch model_name:="tmp_right"`
    
 That' it!
 
